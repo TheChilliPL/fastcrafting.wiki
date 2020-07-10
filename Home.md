@@ -34,6 +34,7 @@ listeners:
   player_joined: false
   item_clicked: true
   item_pickup: true
+use_nbt: true #coming soon
 messages:
   info: |-
     &7FastCrafting {VERSION} installed.
@@ -55,6 +56,10 @@ Doesn't scan all the items, just checks if the result is a workbench.
 **`player_joined`** — runs when a player joins the server, on their inventory.  
 **`item_clicked`** — runs when an item is clicked in an inventory. Includes all types of clicks.  
 **`item_pickup`** — runs when a workbench is picked up, e.g. after it drops from a broken block.
+
+## Use NBT
+By default, the plugin uses NBT to allow e.g. changing the lore after some workbenches already have it.  
+In the upcoming update, it will be possible to disable NBT tags. If the lore is kept the same, it should work fine, but if you're planning to change it, be aware that changing this option to `false` may break older workbenches behavior. In that case, placing the workbench in the world and breaking it should repair it.
 
 ## Messages
 All the text shown by the plugin. Supports color codes.
